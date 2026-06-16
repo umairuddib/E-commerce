@@ -1,0 +1,8 @@
+[
+  { "id": "audio", "name": "Audio", "slug": "audio", "icon": "Headphones", "description": "Wireless headphones, earbuds & speakers", "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" },
+  { "id": "wearables", "name": "Wearables", "slug": "wearables", "icon": "Watch", "description": "Smartwatches and fitness trackers", "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80" },
+  { "id": "computing", "name": "Computing", "slug": "computing", "icon": "Laptop", "description": "Laptops, tablets & accessories", "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80" },
+  { "id": "mobile", "name": "Mobile", "slug": "mobile", "icon": "Smartphone", "description": "Phones and accessories", "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80" },
+  { "id": "gaming", "name": "Gaming", "slug": "gaming", "icon": "Gamepad2", "description": "Consoles, controllers & gear", "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80" },
+  { "id": "smart-home", "name": "Smart Home", "slug": "smart-home", "icon": "Home", "description": "Lights, cameras & assistants", "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80" }
+]
